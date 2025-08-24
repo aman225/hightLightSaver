@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Saved Highlights</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Saved Highlights</h1>
+      <button id="clearAll" title="Delete all highlights">Clear All</button>
+    </header>
+
+    <main id="list" aria-live="polite"></main>
+
+    <footer>
+      <small>
+        Highlights are stored locally on this device (chrome.storage.local).
+      </small>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
